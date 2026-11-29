@@ -10,7 +10,7 @@ const description =
   "Websites, creative design, AI automation and search optimization for individuals and businesses.";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://aignite-website.vercel.app"),
+  metadataBase: new URL("https://aignite-next-three.vercel.app"),
   title,
   description,
   alternates: { canonical: "/" },

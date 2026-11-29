@@ -7,7 +7,7 @@ export const jsonLd = {
       name: "Ruqia Anjum",
       jobTitle: "Front-End Developer",
       email: "aignitedigital3@gmail.com",
-      url: "https://aignite-website.vercel.app/",
+      url: "https://aignite-next-three.vercel.app/",
       address: {
         "@type": "PostalAddress",
         addressLocality: "Peshawar",
@@ -22,7 +22,7 @@ export const jsonLd = {
     {
       "@type": "ProfessionalService",
       name: "AIgnite Digital",
-      url: "https://aignite-website.vercel.app/",
+      url: "https://aignite-next-three.vercel.app/",
       description:
         "Web development, WordPress, design, AI automation, test automation and SEO services.",
       areaServed: "Worldwide",
